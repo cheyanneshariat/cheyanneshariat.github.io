@@ -13,7 +13,7 @@ title                    : "Cheyanne Shariat"
 masthead_title           : "Home" # text of the first link in the top navigation bar
 title_separator          : "-"
 name                     : &name "Cheyanne Shariat"
-description              : &description "Cheyanne Shariat is an astrophysics Ph.D. student at Caltech studying how binary and triple star systems form, interact, and evolve."
+description              : &description "Cheyanne Shariat is an astrophysics Ph.D. candidate at Caltech studying how binary and triple star systems form, interact, and evolve."
 url                      : https://cheyanneshariat.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -27,7 +27,7 @@ author:
   avatar           : "profile2_crop.png"
   name             : "Cheyanne Shariat"
   pronouns         : # example: "she/her"  
-  bio              : "Astrophysics PhD Student"
+  bio              : "Astrophysics PhD Candidate"
   # location         : ""
   employer         : "Caltech"
   uri              : # URL
