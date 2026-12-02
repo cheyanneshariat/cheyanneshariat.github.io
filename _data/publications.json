@@ -1,5 +1,77 @@
 [
   {
+    "bibcode": "2026arXiv261200156S",
+    "title": "The Deep Euclid Bulge Survey: 150 million stars, the IMF across the bulge, and the discovery of wide binaries",
+    "authors": [
+      "Shariat, C.",
+      "Weisz, D. R.",
+      "El-Badry, K.",
+      "Dolphin, A. E."
+    ],
+    "author_count": 4,
+    "self_index": 0,
+    "first_author": true,
+    "year": "2026",
+    "journal": "arXiv",
+    "volume": null,
+    "page": "arXiv:2612.00156",
+    "preprint": true,
+    "refereed": false,
+    "scix": "https://scixplorer.org/abs/2026arXiv261200156S/abstract",
+    "arxiv": "2612.00156",
+    "doi": null
+  },
+  {
+    "bibcode": "2026arXiv261200141S",
+    "title": "Getting Active: An X-ray census of red giant stars",
+    "authors": [
+      "Shariat, C.",
+      "El-Badry, K.",
+      "Fuller, J.",
+      "Pérez Paolino, F.",
+      "Rodriguez, A. C.",
+      "Sharkey, D."
+    ],
+    "author_count": 6,
+    "self_index": 0,
+    "first_author": true,
+    "year": "2026",
+    "journal": "arXiv",
+    "volume": null,
+    "page": "arXiv:2612.00141",
+    "preprint": true,
+    "refereed": false,
+    "scix": "https://scixplorer.org/abs/2026arXiv261200141S/abstract",
+    "arxiv": "2612.00141",
+    "doi": null
+  },
+  {
+    "bibcode": "2026arXiv261200134E",
+    "title": "OpenWD: An open-source code for white dwarf atmospheres and model spectra",
+    "authors": [
+      "El-Badry, K.",
+      "Shariat, C.",
+      "Mo, G.",
+      "Blomberg, L.",
+      "Yamaguchi, N.",
+      "Smith, J.",
+      "Külebi, B.",
+      "Allard, N."
+    ],
+    "author_count": 8,
+    "self_index": 1,
+    "first_author": false,
+    "year": "2026",
+    "journal": "arXiv",
+    "volume": null,
+    "page": "arXiv:2612.00134",
+    "preprint": true,
+    "refereed": false,
+    "scix": "https://scixplorer.org/abs/2026arXiv261200134E/abstract",
+    "arxiv": "2612.00134",
+    "doi": null
+  },
+  {
     "bibcode": "2026arXiv261106915Y",
     "title": "Preparing for the Gaia DR4 Epochalypse: Simulated Epoch Astrometry for Substellar Companion Orbit-Modeling Benchmarks",
     "authors": [
