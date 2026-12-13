@@ -200,12 +200,28 @@ def keep_listed(pubs, cfg):
     return pubs
 
 
+def apply_published(pubs, cfg):
+    """Mark preprints as published when SciX has not yet indexed the journal
+    version. Each entry in published_overrides reads
+    "arXiv ID | journal | volume | article number | DOI". An entry has no effect
+    once SciX lists the paper under its published record."""
+    for entry in cfg.get("published_overrides") or []:
+        arxiv, journal, volume, page, doi = [f.strip() for f in entry.split("|")]
+        for p in pubs:
+            if p.get("arxiv") == arxiv and p["preprint"]:
+                p.update(journal=journal, volume=volume, page=page, doi=doi,
+                         preprint=False, refereed=True)
+                print(f"  marked arXiv:{arxiv} as published in {journal} {volume}")
+    return pubs
+
+
 def main():
     cfg = read_simple_yaml(CONFIG)
     docs = query(cfg["query"], get_token())
     print(f"SciX returned {len(docs)} records")
     pubs = build(docs, cfg)
     pubs = keep_listed(pubs, cfg)
+    pubs = apply_published(pubs, cfg)
     n_first = sum(p["first_author"] for p in pubs)
     OUTPUT.write_text(json.dumps(pubs, indent=2, ensure_ascii=False) + "\n")
     print(f"Wrote {len(pubs)} publications ({n_first} first-author) to "
