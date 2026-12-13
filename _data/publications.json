@@ -136,14 +136,14 @@
     "self_index": 0,
     "first_author": true,
     "year": "2026",
-    "journal": "arXiv",
-    "volume": null,
-    "page": "arXiv:2610.04005",
-    "preprint": true,
-    "refereed": false,
+    "journal": "PASP",
+    "volume": "138",
+    "page": "124204",
+    "preprint": false,
+    "refereed": true,
     "scix": "https://scixplorer.org/abs/2026arXiv261004005S/abstract",
     "arxiv": "2610.04005",
-    "doi": null
+    "doi": "10.1088/1538-3873/aec47f"
   },
   {
     "bibcode": "2026ApJ..1009...94D",
@@ -284,14 +284,14 @@
     "self_index": 0,
     "first_author": true,
     "year": "2026",
-    "journal": "arXiv",
-    "volume": null,
-    "page": "arXiv:2609.19268",
-    "preprint": true,
-    "refereed": false,
+    "journal": "PASP",
+    "volume": "138",
+    "page": "124203",
+    "preprint": false,
+    "refereed": true,
     "scix": "https://scixplorer.org/abs/2026arXiv260919268S/abstract",
     "arxiv": "2609.19268",
-    "doi": null
+    "doi": "10.1088/1538-3873/aec504"
   },
   {
     "bibcode": "2026arXiv260919249S",
