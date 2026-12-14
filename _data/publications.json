@@ -19,6 +19,51 @@
     "doi": null
   },
   {
+    "bibcode": "2026PASP..138l4204S",
+    "title": "A Concordance Model of Neutron Star Kicks",
+    "authors": [
+      "Shariat, C.",
+      "El-Badry, K.",
+      "Naoz, S."
+    ],
+    "author_count": 3,
+    "self_index": 0,
+    "first_author": true,
+    "year": "2026",
+    "journal": "PASP",
+    "volume": "138",
+    "page": "124204",
+    "preprint": false,
+    "refereed": true,
+    "scix": "https://scixplorer.org/abs/2026PASP..138l4204S/abstract",
+    "arxiv": "2610.04005",
+    "doi": "10.1088/1538-3873/aec47f"
+  },
+  {
+    "bibcode": "2026PASP..138l4203S",
+    "title": "A Census of Massive Eclipsing Binaries in the Whirlpool Galaxy",
+    "authors": [
+      "Shariat, C.",
+      "El-Badry, K.",
+      "Gull, M.",
+      "Weisz, D. R.",
+      "Conroy, C.",
+      "Savino, A."
+    ],
+    "author_count": 6,
+    "self_index": 0,
+    "first_author": true,
+    "year": "2026",
+    "journal": "PASP",
+    "volume": "138",
+    "page": "124203",
+    "preprint": false,
+    "refereed": true,
+    "scix": "https://scixplorer.org/abs/2026PASP..138l4203S/abstract",
+    "arxiv": "2609.19268",
+    "doi": "10.1088/1538-3873/aec504"
+  },
+  {
     "bibcode": "2026arXiv261200156S",
     "title": "The Deep Euclid Bulge Survey: 150 million stars, the IMF across the bulge, and the discovery of wide binaries",
     "authors": [
@@ -123,27 +168,6 @@
     "scix": "https://scixplorer.org/abs/2026arXiv261106915Y/abstract",
     "arxiv": "2611.06915",
     "doi": null
-  },
-  {
-    "bibcode": "2026arXiv261004005S",
-    "title": "A concordance model of neutron star kicks",
-    "authors": [
-      "Shariat, C.",
-      "El-Badry, K.",
-      "Naoz, S."
-    ],
-    "author_count": 3,
-    "self_index": 0,
-    "first_author": true,
-    "year": "2026",
-    "journal": "PASP",
-    "volume": "138",
-    "page": "124204",
-    "preprint": false,
-    "refereed": true,
-    "scix": "https://scixplorer.org/abs/2026arXiv261004005S/abstract",
-    "arxiv": "2610.04005",
-    "doi": "10.1088/1538-3873/aec47f"
   },
   {
     "bibcode": "2026ApJ..1009...94D",
@@ -268,30 +292,6 @@
     "scix": "https://scixplorer.org/abs/2026arXiv260932893S/abstract",
     "arxiv": "2609.32893",
     "doi": null
-  },
-  {
-    "bibcode": "2026arXiv260919268S",
-    "title": "A census of massive eclipsing binaries in the Whirlpool Galaxy",
-    "authors": [
-      "Shariat, C.",
-      "El-Badry, K.",
-      "Gull, M.",
-      "Weisz, D. R.",
-      "Conroy, C.",
-      "Savino, A."
-    ],
-    "author_count": 6,
-    "self_index": 0,
-    "first_author": true,
-    "year": "2026",
-    "journal": "PASP",
-    "volume": "138",
-    "page": "124203",
-    "preprint": false,
-    "refereed": true,
-    "scix": "https://scixplorer.org/abs/2026arXiv260919268S/abstract",
-    "arxiv": "2609.19268",
-    "doi": "10.1088/1538-3873/aec504"
   },
   {
     "bibcode": "2026arXiv260919249S",
