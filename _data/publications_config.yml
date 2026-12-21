@@ -23,5 +23,3 @@ exclude_bibcodes:
 # Papers already out in a journal that SciX has not indexed yet. Format:
 # arXiv ID | journal | volume | article number | DOI
 published_overrides:
-  - 2610.04005 | PASP | 138 | 124204 | 10.1088/1538-3873/aec47f
-  - 2609.19268 | PASP | 138 | 124203 | 10.1088/1538-3873/aec504
