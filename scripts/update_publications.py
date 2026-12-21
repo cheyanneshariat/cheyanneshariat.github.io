@@ -215,6 +215,19 @@ def apply_published(pubs, cfg):
     return pubs
 
 
+def pin_arxiv_versions(pubs, cfg):
+    """Link a specific arXiv version, e.g. "2612.20262v1", when the latest
+    version should not be the one shown (such as a temporary withdrawal)."""
+    for pinned in cfg.get("arxiv_versions") or []:
+        base = pinned.split("v")[0]
+        for p in pubs:
+            if p.get("arxiv") in (base, pinned):
+                p["arxiv"] = pinned
+                if p.get("page") == f"arXiv:{base}":
+                    p["page"] = f"arXiv:{pinned}"
+    return pubs
+
+
 def main():
     cfg = read_simple_yaml(CONFIG)
     docs = query(cfg["query"], get_token())
@@ -222,6 +235,7 @@ def main():
     pubs = build(docs, cfg)
     pubs = keep_listed(pubs, cfg)
     pubs = apply_published(pubs, cfg)
+    pubs = pin_arxiv_versions(pubs, cfg)
     n_first = sum(p["first_author"] for p in pubs)
     OUTPUT.write_text(json.dumps(pubs, indent=2, ensure_ascii=False) + "\n")
     print(f"Wrote {len(pubs)} publications ({n_first} first-author) to "

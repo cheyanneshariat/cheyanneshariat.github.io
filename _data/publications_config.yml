@@ -23,3 +23,8 @@ exclude_bibcodes:
 # Papers already out in a journal that SciX has not indexed yet. Format:
 # arXiv ID | journal | volume | article number | DOI
 published_overrides:
+
+# arXiv versions to link in place of the latest one.
+# 2612.20262: v2 is a temporary withdrawal; keep linking the paper (v1).
+arxiv_versions:
+  - 2612.20262v1
