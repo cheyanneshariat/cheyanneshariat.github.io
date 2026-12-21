@@ -1,5 +1,41 @@
 [
   {
+    "bibcode": "2026arXiv261230798E",
+    "title": "OpenOrbit: Four million binaries and 45 black hole candidates from Gaia DR4 astrometry",
+    "authors": [
+      "El-Badry, K.",
+      "Rix, H.-W.",
+      "Lam, C. Y.",
+      "Yamaguchi, N.",
+      "Shariat, C.",
+      "Betancourt, L.",
+      "Burdge, K. B.",
+      "Gull, M.",
+      "Lu, J. R.",
+      "Mahy, L.",
+      "Mazeh, T.",
+      "Mo, G.",
+      "Müller-Horn, J.",
+      "Nagarajan, P.",
+      "Pennell, B.",
+      "Rowan, D.",
+      "Shahaf, S.",
+      "Stoop, M."
+    ],
+    "author_count": 18,
+    "self_index": 4,
+    "first_author": false,
+    "year": "2026",
+    "journal": "arXiv",
+    "volume": null,
+    "page": "arXiv:2612.30798",
+    "preprint": true,
+    "refereed": false,
+    "scix": "https://scixplorer.org/abs/2026arXiv261230798E/abstract",
+    "arxiv": "2612.30798",
+    "doi": null
+  },
+  {
     "bibcode": "2026arXiv261220262S",
     "title": "A sodium-rich star orbiting the nearest known neutron star candidate",
     "authors": [
