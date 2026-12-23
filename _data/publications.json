@@ -1,5 +1,31 @@
 [
   {
+    "bibcode": "2026arXiv261235671M",
+    "title": "Tracing two young pulsars back to their stellar nurseries. Dynamical masses and kinematic ages of PSR B1259-63 and PSR J2032+4127 from Gaia DR4 and pulsar timing",
+    "authors": [
+      "Müller-Horn, J.",
+      "Shahaf, S.",
+      "Rix, H.-W.",
+      "Lam, C.",
+      "Shariat, C.",
+      "El-Badry, K.",
+      "Maccarone, T.",
+      "Mandel, I."
+    ],
+    "author_count": 8,
+    "self_index": 4,
+    "first_author": false,
+    "year": "2026",
+    "journal": "arXiv",
+    "volume": null,
+    "page": "arXiv:2612.35671",
+    "preprint": true,
+    "refereed": false,
+    "scix": "https://scixplorer.org/abs/2026arXiv261235671M/abstract",
+    "arxiv": "2612.35671",
+    "doi": null
+  },
+  {
     "bibcode": "2026arXiv261230798E",
     "title": "OpenOrbit: Four million binaries and 45 black hole candidates from Gaia DR4 astrometry",
     "authors": [
