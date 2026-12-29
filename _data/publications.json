@@ -1,5 +1,29 @@
 [
   {
+    "bibcode": "2026arXiv261245066M",
+    "title": "The pulsar PSR J0614+2229 was born with a tiny natal kick",
+    "authors": [
+      "Mo, G.",
+      "Deller, A. T.",
+      "El-Badry, K.",
+      "McKenzie, M.",
+      "Piro, A. L.",
+      "Shariat, C."
+    ],
+    "author_count": 6,
+    "self_index": 5,
+    "first_author": false,
+    "year": "2026",
+    "journal": "arXiv",
+    "volume": null,
+    "page": "arXiv:2612.45066",
+    "preprint": true,
+    "refereed": false,
+    "scix": "https://scixplorer.org/abs/2026arXiv261245066M/abstract",
+    "arxiv": "2612.45066",
+    "doi": null
+  },
+  {
     "bibcode": "2026arXiv261241350S",
     "title": "A bound tertiary to a dormant black hole. Relative astrometry from epoch images of Gaia BH42",
     "authors": [
